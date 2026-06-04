@@ -1,22 +1,36 @@
-# People-Counter
-It does what the name says it does, man. It counts people.
+# People Counter
 
-# Method
-By using YOLOv4, which is a real-time object detection model published in April 2020 that achieved state-of-the-art performance on the COCO dataset. It breaks the object detection task into two pieces: regression to identify object positioning via bounding boxes and classification to determine the object's class. This implementation of YoloV4 uses the Darknet framework.
+A real-time people detection and counting system built with YOLOv4 and JavaCV, designed to track the number of individuals entering and exiting a monitored area over time.
 
-By using YOLOv4, we are implementing many of the past research contributions in the YOLO family along with a series of new contributions unique to YOLOv4, including new features: WRC, CSP, CmBN, SAT, Mish activation, Mosaic data augmentation, CmBN, DropBlock regularization, and CIoU loss. In short, with YOLOv4, you use a better object detection network architecture and new data augmentation techniques.
+---
 
-# The Why
+## Motivation
 
-My sister went to work at a Fortune 500 company that specializes. My sister talked about how security cameras could watch, count, and monitor people and their behavior to detect whether they were a threat. This piqued my interest, so I created a simplified version that could count the number of people going in and out of an area.
+My sister worked at a Fortune 500 company where security cameras could watch, count, and monitor people to detect potential threats. That sparked my interest in building a simplified version capable of counting the number of people moving in and out of an area.
 
-# Application
-Using [this video](https://www.youtube.com/watch?v=gFRtAAmiFbE) and our algorithm we were able to roughly count how many people entered the area from 12:00 AM to 8:00 AM. 
-![Amount of people over Time](https://github.com/OGPigeon/People-Counter/assets/53824654/f526d4ee-01f7-441f-b0c1-693126f191b1)
+---
 
-# Alogrith In Use
-<img width="560" alt="2023-10-22_222903" src="https://github.com/OGPigeon/People-Counter/assets/53824654/386e9888-576b-4d6a-8d90-3a47f6d3333d">
-<img width="577" alt="2023-10-22_222015" src="https://github.com/OGPigeon/People-Counter/assets/53824654/195f519c-9b15-4eb3-ad53-9a4a83690aa2">
+## How It Works
 
-# Library Used
-The used library is https://github.com/bytedeco/javacv
+This project uses **YOLOv4**, a real-time object detection model released in April 2020 that achieved state-of-the-art results on the COCO dataset. YOLOv4 breaks object detection into two steps: regression to identify object positioning via bounding boxes, and classification to determine the object's class. This implementation is built on top of the Darknet framework.
+
+YOLOv4 builds on prior work in the YOLO family and introduces several new contributions: WRC, CSP, CmBN, SAT, Mish activation, Mosaic data augmentation, DropBlock regularization, and CIoU loss — resulting in a stronger detection backbone and improved data augmentation pipeline.
+
+### Algorithm in Action
+
+<img width="560" alt="Algorithm screenshot 1" src="https://github.com/OGPigeon/People-Counter/assets/53824654/386e9888-576b-4d6a-8d90-3a47f6d3333d">
+<img width="577" alt="Algorithm screenshot 2" src="https://github.com/OGPigeon/People-Counter/assets/53824654/195f519c-9b15-4eb3-ad53-9a4a83690aa2">
+
+---
+
+## Results
+
+Using [this video](https://www.youtube.com/watch?v=gFRtAAmiFbE), the algorithm counted the number of people entering the area between 12:00 AM and 8:00 AM.
+
+![Amount of people over time](https://github.com/OGPigeon/People-Counter/assets/53824654/f526d4ee-01f7-441f-b0c1-693126f191b1)
+
+---
+
+## Library
+
+Built using [JavaCV](https://github.com/bytedeco/javacv), a Java interface to OpenCV and other computer vision libraries.
